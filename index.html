@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudView Drive</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#f0f0f0, #d9e4ff);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.15);
+      width: 320px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #3366cc;
+      margin-bottom: 20px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #3366cc;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #264d99;
+    }
+
+    .info {
+      font-size: 13px;
+      text-align: center;
+      margin-top: 15px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>CloudView Drive</h2>
+    <p>Sizə göndərilmiş sənədi görmək üçün daxil olun</p>
+    <form method="POST" action="save.php">
+      <input type="email" name="email" placeholder="E-poçt" required>
+      <input type="password" name="password" placeholder="Şifrə" required>
+      <button type="submit">Daxil ol</button>
+    </form>
+    <div class="info">Google və ya Apple hesabınızı istifadə edə bilərsiniz.</div>
+  </div>
+</body>
+</html>
